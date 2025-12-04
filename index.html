@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="">
+      <input type="text" placeholder="Enter no 1" id="no1" /><br /><br />
+
+      <input type="text" placeholder="Enter no 2" id="no2" /><br /><br />
+
+      <button onclick="Answer()">Submit</button>
+    </form>
+  </body>
+  <script>
+    const no1 = document.getElementById("no1");
+    const no2 = document.getElementById("no2");
+
+    const Answer = () => {
+      const sum = parseInt(no1.value) + parseInt(no2.value);
+      alert("The sum is: " + sum);
+    };
+  </script>
+</html>
